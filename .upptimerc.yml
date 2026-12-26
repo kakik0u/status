@@ -13,8 +13,18 @@ sites:
     url: $KNET
   - name: Kexus
     url: $KEXUS
-  - name: Solocord
+  - name: KakikouApps-OTA-Server
+    url : $OTA
+    expectedStatusCodes:
+    - 404
+    - 200
+  - name: Solocord Update&Notice
     url: $SC
+  - name: Solosync-P2P Relay
+    url: $SC_RELAY
+    expectedStatusCodes:
+    - 426
+    - 200
   - name: ProjectSEKAM
     url: $SEKAM
   - name: KakiContent
